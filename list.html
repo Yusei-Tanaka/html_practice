@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>とある大学生の写真館</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="contents/favicon.ico">
+    </head>
+    <body>
+      <header id="top" class="site-header">
+        <div class="site-brand">
+          <a class="logo" href="index.html">写真館</a>
+          <p class="tagline">とある大学生の写真記録</p>
+        </div>
+        <button class="menu-toggle" aria-expanded="false" aria-label="メニュー">☰</button>
+        <nav class="navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="inform.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="list.html">List</a></li>
+            <li><a href="camera.html">Camera</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main class="container">
+        <aside class="left">
+          <div class="profile-card">
+            <img src="contents/profile.jpg" alt="プロフィール写真" loading="lazy">
+            <p class="title">とある大学生</p>
+          </div>
+        </aside>
+        <section class="main">
+        <div id="postheader">
+          <div id="postcontainer">
+            <div class="location-card">
+            <table>
+              <caption>
+                <b><u>撮影地リスト</u></b>
+              </caption>
+              <tr>
+                <th>撮影場所</th>
+                <td>京セラドーム大阪</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/april.html#date-04-28">4/28</a>,<a href="post/may.html#date-05-21">5/21</a>,<a href="post/september.html#date-09-18">9/18</a>,<a href="post/september.html#date-09-27">9/27</a>,<a href="post/october.html#date-10-19">10/19</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.422673100756!2d135.47395401744387!3d34.6692804!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e7b24b87684b%3A0x535f75f9161484f1!2z5Lqs44K744Op44OJ44O844Og5aSn6Ziq!5e0!3m2!1sja!2sjp!4v1701191052141!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>法隆寺</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/may.html">5/4</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26264.232083636864!2d135.70857724552636!3d34.62870716846669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60012ff561c38f4f%3A0xe94c9df615e2dbfc!2z5rOV6ZqG5a-6!5e0!3m2!1sja!2sjp!4v1701191227411!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>生駒山 星の広場展望デッキ</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/may.html">5/4</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13124.226911682714!2d135.66866215761146!3d34.67851771683733!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600123eec48d54f1%3A0xea5e56525ed294f7!2z5pif44Gu5bqD5aC05bGV5pyb44OH44OD44Kt!5e0!3m2!1sja!2sjp!4v1701191284403!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>瀬戸内海歴史民俗資料館</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/may.html">5/5</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3292.910722301431!2d133.9284082755966!3d34.37819087303609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3553e6309318fa3f%3A0x220346f665b89907!2z54Cs5oi45YaF5rW35q205Y-y5rCR5L-X6LOH5paZ6aSo!5e0!3m2!1sja!2sjp!4v1701191312795!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>大阪城公園</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/may.html">5/20</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.741237875108!2d135.52144779678957!3d34.686479700000014!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e0c977655555%3A0x67f69eaef984d98b!2z5aSn6Ziq5Z-O5YWs5ZyS!5e0!3m2!1sja!2sjp!4v1701191338703!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>柴原阪大前駅</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/may.html">5/22</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3276.2214766995244!2d135.45605247561554!3d34.80036942288437!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000fa859b577391%3A0x44d95930cde5e423!2z5p-05Y6f6Ziq5aSn5YmN6aeF!5e0!3m2!1sja!2sjp!4v1701191361820!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>堺市役所</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/june.html">6/3</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.2027323193215!2d135.48033327560535!3d34.57373647296503!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000dc8154156457%3A0xae28074b925202c6!2z5aC65biC5b255omA!5e0!3m2!1sja!2sjp!4v1701191478576!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>サントリーカーブ</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html">7/2</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3272.5677661141362!2d135.67987829999996!3d34.892198699999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6001049f16291815%3A0xa663ab681c5b6e02!2z5bGx5bSO6aeF!5e0!3m2!1sja!2sjp!4v1701191658442!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>羽田空港</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html#date-07-16">7/16</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51938.79143552848!2d139.74481967910154!3d35.54939320000002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6018640ba43192e3%3A0xd32c3a9d146f8df!2z5p2x5Lqs5Zu96Zqb56m65riv!5e0!3m2!1sja!2sjp!4v1701191702874!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>東京都庁</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html#date-07-16">7/16</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3240.4931321160143!2d139.6894976174438!3d35.68948070000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cd4b71a37a1%3A0xf1665c37f38661e8!2z5p2x5Lqs6YO95bqB!5e0!3m2!1sja!2sjp!4v1701191798032!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>浅草寺</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html#date-07-16">7/16</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.4656433987407!2d139.7966553!3d35.7147651!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ec1a4463df1%3A0x6c0d289a8292810d!2z5rWF6I2J5a-6!5e0!3m2!1sja!2sjp!4v1701191842037!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>東京タワー</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html#date-07-16">7/16</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7479746645863!2d139.7454329!3d35.6585805!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bbd9009ec09%3A0x481a93f0d2a409dd!2z5p2x5Lqs44K_44Ov44O8!5e0!3m2!1sja!2sjp!4v1701191957409!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>渋谷スクランブル交差点</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html#date-07-17">7/17</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.711378525781!2d139.7005596!3d35.659482!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188bcaeb0cd12b%3A0x20e563a2e0aec969!2z5riL6LC344K544Kv44Op44Oz44OW44Or5Lqk5beu54K5!5e0!3m2!1sja!2sjp!4v1701192009840!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>ハチ公前広場</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html#date-07-17">7/17</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.7281077088887!2d139.70072589999998!3d35.65906990000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188b78491b9667%3A0x1d5a39ab94bbb8d9!2z44OP44OB5YWs5YmN5bqD5aC0!5e0!3m2!1sja!2sjp!4v1701192044396!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>上野アメ横商店街</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html#date-07-17">7/17</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3239.700870960449!2d139.77252681744383!3d35.708977999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188f00af83b787%3A0x654b0a29a45fcf0a!2z5LiK6YeO44Ki44Oh5qiq5ZWG5bqX6KGX!5e0!3m2!1sja!2sjp!4v1701192112038!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>竹下通り</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html#date-07-17">7/17</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.2423776121586!2d139.7051821!3d35.6710335!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cbaf1de5995%3A0xc2becc88ea4e7eb5!2z44CSMTUwLTAwMDEg5p2x5Lqs6YO95riL6LC35Yy656We5a6u5YmN77yR5LiB55uuIOerueS4i-mAmuOCig!5e0!3m2!1sja!2sjp!4v1701192183438!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>明治神宮野球場</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/july.html#date-07-17">7/17</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3241.101929824822!2d139.71488761744385!3d35.674492099999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188c9a0eb42e39%3A0x5a174085841c5258!2z5piO5rK756We5a6u6YeO55CD5aC0!5e0!3m2!1sja!2sjp!4v1701192227574!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>淀川</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/august.html">8/5</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d22222.543861291353!2d135.46629947789944!3d34.71439181184446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e5d02948e611%3A0x524fe50340696c96!2z6Iqx54Gr5omT44Gh5LiK44GS5aC05omA!5e0!3m2!1sja!2sjp!4v1701192333639!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>岡山国際サーキット</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/august.html">8/19</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3271.6472780286977!2d134.2216025!3d34.9153002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3554456366867ec9%3A0xcc6c232208d1003f!2z5bKh5bGx5Zu96Zqb44K144O844Kt44OD44OI!5e0!3m2!1sja!2sjp!4v1701192414864!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>三光館</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/august.html">8/22</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3205.857505746036!2d138.3236070756958!3d36.53343197232438!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x601d941b2eb2561d%3A0xf1f6db111ff995b9!2z5bGx5YWJ6aSo!5e0!3m2!1sja!2sjp!4v1701193306591!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>阿波座駅</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/september.html">9/10</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3280.947233306929!2d135.4865434!3d34.68128120000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e655ddfe44ef%3A0xb3ca96c9930ac0ca!2z6Zi_5rOi5bqn6aeF!5e0!3m2!1sja!2sjp!4v1701192609673!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>百舌鳥八幡宮</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/september.html">9/30</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3285.979137755904!2d135.4947383!3d34.5540836!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000dba31a541aad%3A0xed1adc3995ff599c!2z55m-6IiM6bOl5YWr5bmh5a6u!5e0!3m2!1sja!2sjp!4v1701192745024!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>屋島レクザムフィールド</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/november.html">11/4</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3294.3690100198155!2d134.1017305!3d34.3410855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3553934e7c1d4dd9%3A0x4a837a7b428a510f!2z5bGL5bO244Os44Kv44K244Og44OV44Kj44O844Or44OJ!5e0!3m2!1sja!2sjp!4v1701192854396!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>丸亀城</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/november.html">11/5</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3296.5318352981653!2d133.79780007559245!3d34.285988673069845!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3553d887ddde8939%3A0x2858588e39596e2b!2z5Li45LqA5Z-O!5e0!3m2!1sja!2sjp!4v1701192919221!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>瀬戸大橋記念公園</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/november.html">11/5</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3293.9647002995016!2d133.8239032755954!3d34.35137647304576!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3553dfadaffecf2b%3A0xc51e55e608cef8ab!2z54Cs5oi45aSn5qmL6KiY5b-15YWs5ZyS!5e0!3m2!1sja!2sjp!4v1701192980025!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>沙弥ナカンダ浜</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/november.html">11/5</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3056.572617079647!2d133.82003452358688!3d34.35100278212147!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3553dfa8b9469599%3A0x3d4ab09431c65270!2z5rKZ5byl44OK44Kr44Oz44OA5rWc!5e0!3m2!1sja!2sjp!4v1701193036209!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>沙弥島海岸</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/november.html">11/5</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1647.0550599147175!2d133.82030053873527!3d34.34767539326179!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3553dfa849d94d09%3A0xba9a47fc86a278ba!2z5rKZ5byl5bO25rW35bK4!5e0!3m2!1sja!2sjp!4v1701193060813!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>大阪公立大学 杉本キャンパス</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/november.html">11/11</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.470004888253!2d135.50210777560616!3d34.592274772958405!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000dc136a7386e3%3A0xfe2b473deb1d73ec!2z5aSn6Ziq5YWs56uL5aSn5a2mIOadieacrOOCreODo-ODs-ODkeOCuQ!5e0!3m2!1sja!2sjp!4v1701193351867!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+            <div class="location-card">
+            <table>
+              <tr>
+                <th>撮影場所</th>
+                <td>心斎橋筋</td>
+              </tr>
+              <tr>
+                <th>撮影日</th>
+                <td><a href="post/november.html">11/23</a></td>
+              </tr>
+              <tr>
+                <th>マップ</th>
+                <td><iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3281.3147552984374!2d135.49869412560992!3d34.67200472292984!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6000e711361b1273%3A0xc014cffbbb0ac797!2z44CSNTQyLTAwODUg5aSn6Ziq5bqc5aSn6Ziq5biC5Lit5aSu5Yy65b-D5paO5qmL562L!5e0!3m2!1sja!2sjp!4v1701193215023!5m2!1sja!2sjp" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></td>              
+              </tr>
+            </table>
+            </div>
+          </div>
+        </div>
+    </section>
+    <aside class="right">
+      <div class="profile-card">
+        <div class="title">地図と更新</div>
+        <div class="new"><a href="post/november.html">11月の投稿</a></div>
+      </div>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div>© 写真館</div>
+    <div><a href="#top">ページトップへ</a></div>
+  </footer>
+  <script src="scripts.js"></script>
+</html>

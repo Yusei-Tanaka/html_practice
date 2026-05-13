@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8">
+        <title>とある大学生の写真館</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="contents/favicon.ico">
+    </head>
+    <body>
+      <header id="top" class="site-header">
+        <div class="site-brand">
+          <a class="logo" href="index.html">写真館</a>
+          <p class="tagline">とある大学生の写真記録</p>
+        </div>
+        <button class="menu-toggle" aria-expanded="false" aria-label="メニュー">☰</button>
+        <nav class="navigation">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="inform.html">About</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="list.html">List</a></li>
+            <li><a href="camera.html">Camera</a></li>
+          </ul>
+        </nav>
+      </header>
+      <main class="container">
+        <aside class="left">
+          <div class="profile-card">
+            <img src="contents/profile.jpg" alt="プロフィール写真" loading="lazy">
+            <p class="title">とある大学生</p>
+          </div>
+        </aside>
+        <section class="main">
+          <div class="h1">
+            <b>とある大学生の写真館</b>
+          </div>
+          <div class="slide-container">
+            <div class="slide">
+              <img class="slide-image active" src="contents/image-1.jpg" alt="写真1" loading="lazy">
+              <img class="slide-image" src="contents/image-2.jpg" alt="写真2" loading="lazy">
+              <img class="slide-image" src="contents/image-3.jpg" alt="写真3" loading="lazy">
+              <img class="slide-image" src="contents/profile.jpg" alt="写真4" loading="lazy">
+            </div>
+            <button class="slide-prev" aria-label="前へ">&#10094;</button>
+            <button class="slide-next" aria-label="次へ">&#10095;</button>
+            <div class="slide-dots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+              <span class="dot" data-index="2"></span>
+              <span class="dot" data-index="3"></span>
+            </div>
+          </div>
+          <div id="h2"><b><u>新着情報</u></b></div>
+          <div id="container">
+          <div class="new">
+            <p>✨Galleryにて<a href="post/november.html">11月</a>の投稿をしました！</p>
+          </div>
+          <div class="new">
+            <p>✨Galleryにて<a href="post/october.html">10月</a>の投稿をしました！</p>
+          </div>
+          <div class="new">
+            <p>✨Galleryにて<a href="post/september.html">9月</a>の投稿をしました！</p>
+          </div>
+          <div class="new">
+            <p>✨Galleryにて<a href="post/august.html">8月</a>の投稿をしました！</p>
+          </div>
+          <div class="new">
+            <p>✨Galleryにて<a href="post/july.html">7月</a>の投稿をしました！</p>
+          </div>
+          <div class="new">
+            <p>✨Galleryにて<a href="post/june.html">6月</a>の投稿をしました！</p>
+          </div>
+          <div class="new">
+            <p>✨Galleryにて<a href="post/may.html">5月</a>の投稿をしました！</p>
+          </div>
+          <div class="new">
+            <p>✨Galleryにて<a href="post/april.html">4月</a>の投稿をしました！</p>
+          </div>
+        </div>
+        <div class="address">
+          <p><u>お問い合わせはこちらからどうぞ</u></p>
+          <form method="post">
+            <p><input type="text" name="namae"></p>
+            <p>
+              <input type="submit" value="送信 ">
+              <input type="reset" value="取消 ">
+            </p>
+          </form>
+        </div>
+      <div class="attention">
+          写真の著作権は撮影者に帰属しますので、無断使用はご遠慮願います。
+      </div>
+    </section>
+    <aside class="right">
+      <div class="profile-card">
+        <div class="title">最新投稿</div>
+        <div class="new"><a href="post/november.html">11月の投稿</a></div>
+        <div class="new"><a href="post/october.html">10月の投稿</a></div>
+      </div>
+    </aside>
+  </main>
+  <footer class="site-footer">
+    <div>© 写真館</div>
+    <div><a href="#top">ページトップへ</a></div>
+  </footer>
+  <script src="scripts.js"></script>
+</html>
